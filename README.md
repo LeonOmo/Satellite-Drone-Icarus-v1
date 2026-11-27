@@ -1,6 +1,6 @@
 # SatDrone Icarus v1
 
-A compact, rocket deployable satellite drone designed for atmospheric sensing. Featuring a cylindrical form factor with folding arms, an integrated 30mm active cooling channel, and full telemetry capabilities.
+A compact, rocket deployable satellite drone designed for atmospheric sensing. Featuring a cylindrical form factor with folding arms, an integrated 30mm active cooler, and full telemetry capabilities.
 
 ## Why does it exist?
 
