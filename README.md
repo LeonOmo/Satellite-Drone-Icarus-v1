@@ -13,6 +13,28 @@ A compact, rocket deployable satellite drone designed for atmospheric sensing. F
 - Thermal Management: 30x30x7mm 5V microfan
 - FPV: BetaFPV Air VTX & BetaFPV Air Camera for live video feed
 
+## BOM
+
+|Component|Description / Function|Qty|Total Item Price|
+| - | - | - | - |
+|GEPRC TAKER G4 45A AIO|Flight Controller & ESC|1|$63.99|
+|1103 Brushless Motors 11000 kv|Motors (4x Set)|1|$39.99|
+|40mm Micro Propellers|4x Props|1|$2.51|
+|1\.5g Digital Linear Servos|Folding Arm & Landing Gear|4|$34.74|
+|BetaFPV LAVA 2S 450mAh 75C|LiHV Batteries|1|$17.99|
+|2S Whoop Cable Pigtail|Series Adapter Cable|2|$3.99|
+|MakerHawk 30x30x7mm 5V Fan|Cooling the videotransmitter|1|$4.82|
+|BetaFPV Air VTX|Analog FPV Videotransmitter|1|$11.99|
+|BetaFPV Air Camera|Micro FPV Camera|1|$9.99|
+|5\.8GHz Micro Stubby Antenna|Ultra Compact VTX Antenna|1|$10.51|
+|RadioMaster RP1 V2 ExpressLRS|2\.4GHz Receiver with T-Antenna|1|$24.80|
+|BME280 Breakout Board|Barometer Temp & Humidity|1|$7.46|
+|HGLRC M100 Mini GPS|GPS Module|1|$23.73|
+|5V Active Micro Buzzer|Buzzer|1|$2.00|
+|YIXISI M2 Nylon Standoff Kit|Mounting Hardware|1|$9.28|
+|M3x10mm Steel Countersunk Screws|Chassis Fasteners|1|$4.17|
+|TOTAL|||$271.96|
+
 # Tools
 
 - 3D Design: Desinged in Onshape (Printed with PLA)
