@@ -2,7 +2,7 @@
 
 A compact, rocket deployable satellite drone designed for atmospheric sensing. Featuring a cylindrical form factor with folding arms, an integrated 30mm active cooling channel, and full telemetry capabilities.
 
-# Features
+## Features
 
 - Form Factor & Deployment: The satdrone was designed for compact storage (to be used as payload in small / big rockets) and deployment with linearservos which fold open the motor arms
 - Flight Controller: GEPRC TAKER G4 45A AIO
@@ -35,25 +35,29 @@ A compact, rocket deployable satellite drone designed for atmospheric sensing. F
 |M3x10mm Steel Countersunk Screws|Chassis Fasteners|1|$4.17|
 |TOTAL|||$271.96|
 
-# Tools
+## Tools
 
 - 3D Design: Desinged in Onshape (Printed with PLA)
 - Firmware: Betaflight
 
-# CAD
+## CAD
 
 <img width="500" height="500" alt="Screenshot 2026-08-27 015930" src="https://github.com/user-attachments/assets/f26dca5e-a598-4bef-a437-14cbb87c6cf7" />
 <img width="500" height="500" alt="Screenshot 2026-08-27 015941" src="https://github.com/user-attachments/assets/c11a425a-1352-44ec-8dec-02deecf735f8" />
 <img width="271" height="510" alt="Screenshot 2026-09-08 200246" src="https://github.com/user-attachments/assets/92688d41-1d58-4687-b21e-52856d0349f6" />
 
-# Credits
+> Note: The CAD model is currently a work in progress. (it will be finished when i get the hardware)
+
+## Credits
+
 Inspired by "IBUILDSTUFF" on Youtube
 
-# Extras 
+## Extras 
+
 My first ever drone build, im always open to improvements. 
 The CAD is NOT finished its just as much as i can do without the hardware.
 
-# Bonus
+## Bonus
 
 Scratched ideas
 
