@@ -2,6 +2,11 @@
 
 A compact, rocket deployable satellite drone designed for atmospheric sensing. Featuring a cylindrical form factor with folding arms, an integrated 30mm active cooling channel, and full telemetry capabilities.
 
+## Why does it exist?
+
+- Atmospheric Sensing: Captures barometric preassire, temperature, and humidity
+- Aerospace Project: Ive always wanted to make something really challing in the aerospace area.
+
 ## Features
 
 - Form Factor & Deployment: The satdrone was designed for compact storage (to be used as payload in small / big rockets) and deployment with linearservos which fold open the motor arms
