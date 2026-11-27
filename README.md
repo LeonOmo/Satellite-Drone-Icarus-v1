@@ -70,4 +70,10 @@ Scratched ideas
 
 <img width="400" height="400" alt="Screenshot 2026-08-21 182921" src="https://github.com/user-attachments/assets/9097da38-9dbb-4d2a-8e88-1e1dcc339cb3" />
 
+Possible Pull up Systems
+
+<img width="521" height="568" alt="2Screenshot 2026-08-23 172010" src="https://github.com/user-attachments/assets/1c8a7c50-c7a1-4217-8724-cd6ef6a4c72d" />
+<img width="521" height="568" alt="Screenshot 2026-08-23 172010 (1)" src="https://github.com/user-attachments/assets/6178ca95-903c-4d71-85e9-80edc0e4c00f" />
+<img width="521" height="568" alt="image (1)" src="https://github.com/user-attachments/assets/1ada9c11-6ccc-43cf-8dc6-ae17590d729d" />
+
 
